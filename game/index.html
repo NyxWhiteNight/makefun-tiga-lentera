@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiga Lentera — Light the Three Lanterns</title>
+<link rel="stylesheet" href="src/table.css">
+</head>
+<body>
+<main id="table" aria-label="Tiga Lentera card game table">
+  <header id="scoreboard">
+    <div class="score" id="score-rival"><span class="who">Rival Keeper</span><span class="pips"></span><strong class="points">0</strong></div>
+    <div id="banner" role="status">Light the three lanterns. First to 10 wins.</div>
+    <div class="score" id="score-you"><span class="who">You</span><span class="pips"></span><strong class="points">0</strong></div>
+  </header>
+
+  <section id="rival-hand" class="hand" aria-label="Rival hand"></section>
+
+  <section id="lanterns" aria-label="Three lantern targets"></section>
+
+  <section id="discard-row">
+    <div id="deck-pile" title="Deck"></div>
+    <div id="discard-pile" title="Discard pile"></div>
+    <p id="hint">Play a card of the lantern's colour with a number equal or higher to light it. Gold lantern = 3 points, others = 1. Discard an exact match of the top card to earn a bonus turn.</p>
+  </section>
+
+  <section id="your-hand" class="hand" aria-label="Your hand"></section>
+</main>
+
+<section id="title-screen" class="overlay">
+  <div class="panel">
+    <div class="title-lanterns"><span class="mini red"></span><span class="mini gold"></span><span class="mini teal"></span></div>
+    <h1>Tiga Lentera</h1>
+    <p class="tagline">Light the three lanterns. First keeper to <strong>10 points</strong> wins the night market.</p>
+    <ul class="rules">
+      <li>Match a lantern's <strong>colour</strong> and meet or beat its <strong>number</strong> to light it.</li>
+      <li>Gold lantern scores <strong>3</strong>, red and teal score <strong>1</strong>.</li>
+      <li>Discard an <strong>exact match</strong> of the top card to steal a bonus turn.</li>
+    </ul>
+    <button id="start-button" type="button">Light the lanterns</button>
+    <p class="keys">Click a card, or use arrow keys and Enter.</p>
+  </div>
+</section>
+
+<section id="end-screen" class="overlay hidden">
+  <div class="panel">
+    <div class="title-lanterns"><span class="mini red"></span><span class="mini gold"></span><span class="mini teal"></span></div>
+    <h1 id="end-title">You win!</h1>
+    <p id="end-text" class="tagline"></p>
+    <button id="again-button" type="button">Play again</button>
+  </div>
+</section>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
